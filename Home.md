@@ -6,6 +6,8 @@
 3. [How does it work?](https://github.com/NinjaSiren/Yes-Vehicles-finally/wiki#-how-does-it-work)
 4. [Additional Notes](https://github.com/NinjaSiren/Yes-Vehicles-finally/wiki#-additional-notes)
 
+***
+
 ### * Installation instructions:
 1. Make sure that you have JecsTools and -O21-Vehicle Framework installed.
 2. Extract and copy the contents in the Mods folder.
