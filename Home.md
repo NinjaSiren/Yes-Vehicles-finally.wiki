@@ -1,5 +1,11 @@
 # Welcome to the Yes, Vehicles, Finally wiki!
 
+## Table of Contents:
+1. [Instructions](https://github.com/NinjaSiren/Yes-Vehicles-finally/wiki#-installation-instructions)
+2. [Mod Load Order](https://github.com/NinjaSiren/Yes-Vehicles-finally/wiki#-mod-load-order-follow-this)
+3. [How does it work?](https://github.com/NinjaSiren/Yes-Vehicles-finally/wiki#-how-does-it-work)
+4. [Additional Notes](https://github.com/NinjaSiren/Yes-Vehicles-finally/wiki#-additional-notes)
+
 ### * Installation instructions:
 1. Make sure that you have JecsTools and -O21-Vehicle Framework installed.
 2. Extract and copy the contents in the Mods folder.
