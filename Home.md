@@ -1,0 +1,45 @@
+# Welcome to the Yes, Vehicles, Finally wiki!
+
+### * Installation instructions:
+1. Make sure that you have JecsTools and -O21-Vehicle Framework installed.
+2. Extract and copy the contents in the Mods folder.
+3. Enjoy!
+
+***
+
+### * Mod Load Order (follow this):
+1. Core
+2. JecsTools
+3. [O21] Vehicle Framework
+4. Combat Extended
+5. Other mods...
+6. Yes, Vehicles, Finally!
+
+**Make sure that Yes, Vehicles, Finally! is the last mod loaded or the last mod from Combat Extended, or other optional mods.**
+
+***
+
+**How does it work?**
+
+To acquire a vehicle you need to **research Machining and Smithing** and then you will be able to build the Vehicle Table. With it you can construct a box filled with vehicular pieces, and vehicle weapons.
+
+To assemble the vehicle, **instruct a pawn** to follow the included manual in the box. Upon following guides 1-Z on your Ikea manual and throwing away the last 5 screws, your pawn will have successfully assembled a working scrap heap!
+
+Upon assigning a driver, you must **instruct the vehicle to draft itself** for glorious duty. Just like any partially oiled machine, you’ll have to **fill and power it with chemfuel!**
+
+You will need both a **driver and a gunner to shoot from the vehicle.** Only the burst cannon, and machine cannon fits on the APC, and Machine Gun fits only with the Truck and ATV. (visually buggy yet, but works)
+
+**You got 4 vehicles currently in the mod:**
+* Tank
+* APC
+* Truck
+* ATV
+
+**With 5 types of vehicular weapons:**
+* Rail Cannon
+* Tank Cannon
+* Burst Cannon
+* Machine Cannon
+* Machine Gun
+
+And make sure you got alot of **Steel, Component, and Plasteel in your inventory** to craft the vehicles and weapons.
