@@ -19,7 +19,7 @@
 
 ***
 
-**How does it work?**
+## * How does it work?
 
 To acquire a vehicle you need to **research Machining and Smithing** and then you will be able to build the Vehicle Table. With it you can construct a box filled with vehicular pieces, and vehicle weapons.
 
@@ -43,3 +43,15 @@ You will need both a **driver and a gunner to shoot from the vehicle.** Only the
 * Machine Gun
 
 And make sure you got alot of **Steel, Component, and Plasteel in your inventory** to craft the vehicles and weapons.
+
+***
+
+## * Additional Notes
+* For Combat Extended users, vehicles does not need to be loaded up with ammo to work.
+* If your goal is caravanning, load the driver into the vehicles first, then create the caravan.
+* The Vehicles Mod cannot be removed from a saved game. 
+* AI factions may be able to use vehicles in raids, caravans, and bases.
+* This mod is compatible with existing saves, it does not require you to start a new game.
+* The Vehicles Mod requires the JecsTools Library and the [O21] Vehicle Framework in order to work. Please, ensure you 
+  have them installed and on a higher position in the mods list.
+* Compatible with the latest Combat Extended and Run and Gun.
