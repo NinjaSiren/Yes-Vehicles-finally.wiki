@@ -56,7 +56,7 @@ And make sure you got alot of **Steel, Component, and Plasteel in your inventory
 
 ## * Additional Notes
 * For Combat Extended users, vehicles does not need to be loaded up with ammo to work.
-* If your goal is caravanning, load the driver into the vehicles first, then create the caravan.
+* If your goal is caravanning, load the driver into the vehicles first, then create the caravan with one colonist outside the vehicle.
 * The Vehicles Mod cannot be removed from a saved game. 
 * AI factions may be able to use vehicles in raids, caravans, and bases.
 * This mod is compatible with existing saves, it does not require you to start a new game.
