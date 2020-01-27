@@ -29,32 +29,42 @@
 
 ## * How does it work?
 
-To acquire a vehicle you need to **research Machining and Smithing** and then you will be able to build the Vehicle Table. With it you can construct a box filled with vehicular pieces, and vehicle weapons.
+To acquire a vehicle, you need to research Machining and Smithing and then you will be able to build the Vehicle Table. With it you can construct a box filled with vehicular pieces, and vehicle weapons.
 
-To assemble the vehicle, **instruct a pawn** to follow the included manual in the box. Upon following guides 1-Z on your Ikea manual and throwing away the last 5 screws, your pawn will have successfully assembled a working scrap heap!
+To assemble the vehicle, instruct a pawn to follow the included manual in the box (right-click the box). Upon following guides 1-Z on your Ikea manual and throwing away the last 5 screws, your pawn will have successfully assembled a working scrap heap!
 
-Upon assigning a driver, you must **instruct the vehicle to draft itself** for glorious duty. Just like any partially oiled machine, you’ll have to **fill and power it with chemfuel!**
+Upon assigning a driver, you must instruct the vehicle to draft itself for glorious duty. Just like any partially oiled machine, you’ll have to fill and power it with chemfuel!
 
-You will need both a **driver and a gunner to shoot from the vehicle.** Only the burst cannon, and machine cannon fits on the APC, and Machine Gun fits only with the Truck and ATV. (visually buggy yet, but works)
+You will need both a driver and a gunner to shoot from the vehicle. Only the burst cannon, and machine cannon fits on the APC, and Machine Gun fits only with the Truck and ATV. (visually buggy yet, but works)
 
-**You got 4 vehicles currently in the mod:**
+Reloading/loading CE ammo to your vehicle weapon of choice is done by:
+First knowing what ammo the weapon, then install the weapon on to your vehicle of choice.
+Right click the vehicle then select reload.
+Make sure you got enough ammo for it.
+
+When doing a caravan with a vehicle, make sure you include one colonist outside the vehicle to not get the "Downed Colonist" feature/issue from the Vehicle Framework.
+
+## * You got 5 vehicles currently in the mod:
 * Tank
 * APC
 * Truck
 * ATV
+* Cart
 
-**With 5 types of vehicular weapons:**
+## * With 7 types of vehicular weapons:
 * Rail Cannon
 * Tank Cannon
+* Artillery Cannon
+* Naval Cannon
 * Burst Cannon
 * Machine Cannon
 * Machine Gun
 
-And make sure you got alot of **Steel, Component, and Plasteel in your inventory** to craft the vehicles and weapons.
+**And make sure you got alot of Steel, Component, and Plasteel in your inventory to craft the vehicles and weapons.**
 
 ***
 
-## * Additional Notes
+### * Additional Notes
 * For Combat Extended users, vehicles does not need to be loaded up with ammo to work.
 * If your goal is caravanning, load the driver into the vehicles first, then create the caravan with one colonist outside the vehicle.
 * The Vehicles Mod cannot be removed from a saved game. 
