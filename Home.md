@@ -38,9 +38,9 @@ Upon assigning a driver, you must **instruct the vehicle to draft** itself for g
 You will need both a **driver and a gunner to shoot from the vehicle.** Only the burst cannon, and machine cannon fits on the APC, and Machine Gun fits only with the Truck and ATV. (visually buggy yet, but works)
 
 Reloading/loading CE ammo to your vehicle weapon of choice is done by:
-*** First knowing what ammo the weapon, then install the weapon on to your vehicle of choice.**
-*** Right click the vehicle then select reload.**
-*** Make sure you got enough ammo for it.**
+* **First knowing what ammo the weapon, then install the weapon on to your vehicle of choice.**
+* **Right click the vehicle then select reload.**
+* **Make sure you got enough ammo for it.**
 
 When doing a caravan with a vehicle, make sure you **include one colonist outside the vehicle** to not get the "Downed Colonist" feature/issue from the Vehicle Framework.
 
