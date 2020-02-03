@@ -44,6 +44,8 @@ Reloading/loading CE ammo to your vehicle weapon of choice is done by:
 
 When doing a caravan with a vehicle, make sure you **include one colonist outside the vehicle** to not get the "Downed Colonist" feature/issue from the Vehicle Framework.
 
+You can use Giddy-up mods to make the one colonist outside the vehicle have a "vehicle", so your caravans will have faster movement on the map.
+
 ### You got 5 vehicles currently in the mod:
 * Tank
 * APC
